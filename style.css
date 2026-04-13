@@ -1,0 +1,49 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(135deg, #ffeef2, #ffd6e0);
+}
+
+header {
+    background: #ff4d6d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.booking {
+    background: white;
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+button {
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e63e5c;
+}
+
+#message {
+    text-align: center;
+    margin-top: 10px;
+    color: green;
+}

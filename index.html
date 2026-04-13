@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Запись на маникюр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Студия маникюра 💅</h1>
+    <p>Онлайн запись</p>
+</header>
+
+<section class="booking">
+    <h2>Запись</h2>
+
+    <form id="bookingForm">
+
+        <input type="text" id="name" placeholder="Ваше имя" required>
+
+        <input type="tel" id="phone" placeholder="Телефон" required>
+
+        <select id="service" required>
+            <option value="">Выберите услугу</option>
+            <option>Маникюр</option>
+            <option>Гель-лак</option>
+            <option>Наращивание</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <input type="time" id="time" required>
+
+        <button type="submit">Записаться</button>
+
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
